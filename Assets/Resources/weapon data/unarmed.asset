@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bef9d3853effed545baae102b8121bb6, type: 3}
+  m_Name: unarmed
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponData
+  weaponName: unarmed
+  weaponIndex: 0
+  handOffsetPosition: {x: 0, y: 0, z: 0}
+  handOffsetRotation: {x: 0, y: 0, z: 0, w: 0}
+  handScale: {x: 1, y: 1, z: 1}
+  damage: 10
+  fireRate: 0.5
+  shootingSpeed: 20
+  animatorController: {fileID: 9100000, guid: 4c017ffc82911c1489a86bb412b5b3b4, type: 2}
+  worldPrefab: {fileID: 6241060569393846184, guid: e30258ff01c0b3f44ac29bb5a7f4ef54, type: 3}
+  handPrefab: {fileID: 6241060569393846184, guid: e30258ff01c0b3f44ac29bb5a7f4ef54, type: 3}
+  weaponBlock: 0

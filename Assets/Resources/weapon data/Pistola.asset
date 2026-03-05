@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bef9d3853effed545baae102b8121bb6, type: 3}
+  m_Name: Pistola
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponData
+  weaponName: pistola
+  weaponIndex: 2
+  handOffsetPosition: {x: 0.013, y: 0.005, z: -0.003}
+  handOffsetRotation: {x: 0.5048965, y: 0.28845695, z: 0.7925287, w: -0.1837673}
+  handScale: {x: 0.1, y: 0.1, z: 0.1}
+  damage: 50
+  fireRate: 0.5
+  bulletSpeed: 30
+  bulletSpread: 0
+  proyectiles: 0
+  animatorController: {fileID: 9100000, guid: 58c4740775cbb5c448c3d81092d4b329, type: 2}
+  worldPrefab: {fileID: 1256933052582555181, guid: 806d54ff52865f44e85a18b7a2031c3d, type: 3}
+  handPrefab: {fileID: 6949219968297497114, guid: 55b1fd5f577255c4a8338b61385780ec, type: 3}
+  weaponBlock: 0
+  IsRanged: 1
+  ishitscan: 0

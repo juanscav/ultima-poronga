@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bef9d3853effed545baae102b8121bb6, type: 3}
+  m_Name: espadahielo
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponData
+  weaponName: espadahielo
+  weaponIndex: 1
+  handOffsetPosition: {x: 0, y: 0.01, z: 0}
+  handOffsetRotation: {x: -0.10938172, y: -0.40821812, z: 0.875426, w: -0.2345697}
+  handScale: {x: 0.1, y: 0.1, z: 0.1}
+  damage: 60
+  fireRate: 1
+  shootingSpeed: 20
+  animatorController: {fileID: 9100000, guid: 3b0e0230abe2a3d47bcbd54ef62f37f1, type: 2}
+  worldPrefab: {fileID: 4481534256311779593, guid: 98bf4334e50e37c408b0e941a071fae5, type: 3}
+  handPrefab: {fileID: 4481534256311779593, guid: 1cc5b08a8a63f0d41869f879df7c9876, type: 3}
+  weaponBlock: 1

@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bef9d3853effed545baae102b8121bb6, type: 3}
+  m_Name: 4 Barrel Shotgun
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponData
+  weaponName: 4 Barrel Shotgun
+  weaponIndex: 3
+  handOffsetPosition: {x: 0, y: 0, z: 0}
+  handOffsetRotation: {x: 0, y: 0, z: 0, w: 0}
+  handScale: {x: 0.1, y: 0.1, z: 0.1}
+  damage: 10
+  fireRate: 0.5
+  bulletSpeed: 20
+  bulletSpread: 0.1
+  proyectiles: 7
+  animatorController: {fileID: 9100000, guid: 64947acfb898d3949a8d4748a46f801d, type: 2}
+  worldPrefab: {fileID: 1219599252268934099, guid: 49baa32d87ef19b46ab0ca337a2148ff, type: 3}
+  handPrefab: {fileID: 1219599252268934099, guid: 361eb65cda149604b80b4070bff96e91, type: 3}
+  weaponBlock: 0
+  IsRanged: 1
+  ishitscan: 1
