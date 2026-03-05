@@ -16,7 +16,6 @@ public class NetworkBullet : NetworkBehaviour
         hitbox = GetComponent<Collider>();
     }
     
-
     // Publica la intención; el cliente llama esto y el servidor ejecuta la inicialización real.
     public void Fire(Vector3 dir, Collider ownerCollider, float damage, float speed, ulong attackerId)
     {
